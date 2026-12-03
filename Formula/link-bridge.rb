@@ -1,8 +1,8 @@
 class LinkBridge < Formula
   desc "Local pages that turn a web link into an app link (Obsidian, Finder, vaults)"
   homepage "https://github.com/johntrandall/link-bridge"
-  url "https://github.com/johntrandall/link-bridge/archive/refs/tags/v0.1.16.tar.gz"
-  sha256 "1864da7843eb717e5fb96610bd2c1f69fc53e69952fd00982ce1351ceb6ed502"
+  url "https://github.com/johntrandall/link-bridge/archive/refs/tags/v0.1.17.tar.gz"
+  sha256 "33e5a9f34d0ab7a972eb72304897e5814ff76ae279683bb6e9dd9b9a42f8f2aa"
   license "MIT"
   head "https://github.com/johntrandall/link-bridge.git", branch: "main"
 
@@ -39,6 +39,8 @@ class LinkBridge < Formula
       /reveal links need the handler app once per Mac:
         link-bridge install-handler     # builds ~/Applications/Reveal in Finder.app
         link-bridge doctor
+      After every upgrade, run `link-bridge install-handler` again: the handler apps carry
+      their own copies of the resolvers (`link-bridge doctor` says STALE when they differ).
       Optional, to drop the port from links (Caddy on 127.0.0.1:80 as a root daemon):
         brew install caddy && link-bridge install-front-door
 
