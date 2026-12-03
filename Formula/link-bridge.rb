@@ -1,8 +1,8 @@
 class LinkBridge < Formula
   desc "Local pages that turn a web link into an app link (Obsidian, Finder, vaults)"
   homepage "https://github.com/johntrandall/link-bridge"
-  url "https://github.com/johntrandall/link-bridge/archive/refs/tags/v0.1.15.tar.gz"
-  sha256 "95a00c8598b5374daadeab178b1e12516076fe5728f18ed5c1b6955a5cfbb5ee"
+  url "https://github.com/johntrandall/link-bridge/archive/refs/tags/v0.1.16.tar.gz"
+  sha256 "1864da7843eb717e5fb96610bd2c1f69fc53e69952fd00982ce1351ceb6ed502"
   license "MIT"
   head "https://github.com/johntrandall/link-bridge.git", branch: "main"
 
