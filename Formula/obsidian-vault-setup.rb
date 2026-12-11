@@ -3,8 +3,8 @@ class ObsidianVaultSetup < Formula
 
   desc "Make any folder an Obsidian vault with your plugin roster, via Obsidian's CLI"
   homepage "https://github.com/johntrandall/obsidian-vault-setup"
-  url "https://github.com/johntrandall/obsidian-vault-setup/archive/refs/tags/v0.1.16.tar.gz"
-  sha256 "23db9433ed6792c1e96fdd254edfb44d05cbc2817f46e2a56be59e79d321b0b9"
+  url "https://github.com/johntrandall/obsidian-vault-setup/archive/refs/tags/v0.1.17.tar.gz"
+  sha256 "91eedbb825ea747cda3ddc0da7ef701ff648f62a3b57db238cbf948cbfd0bd88"
   license "MIT"
   head "https://github.com/johntrandall/obsidian-vault-setup.git", branch: "main"
 
