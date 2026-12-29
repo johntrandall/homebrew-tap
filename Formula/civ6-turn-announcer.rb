@@ -1,8 +1,8 @@
 class Civ6TurnAnnouncer < Formula
   desc "Spoken turn alerts for live multiplayer Civilization VI"
   homepage "https://github.com/johntrandall/civ6-turn-announcer"
-  url "https://github.com/johntrandall/civ6-turn-announcer/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "4aaecec2a1e412b7995d9105e588027173291f86e148094870ed07b260e1a26c"
+  url "https://github.com/johntrandall/civ6-turn-announcer/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "5786adc86419afe3350a743f918217f2f953effb5845693976550d1d222f287a"
   license "MIT"
   head "https://github.com/johntrandall/civ6-turn-announcer.git", branch: "main"
 
@@ -26,8 +26,8 @@ class Civ6TurnAnnouncer < Formula
 
   def caveats
     <<~EOS
-      To start it at login under its own name in System Settings > Login Items:
-        civ6-turn-announcer --install-login-item
+      To get the menu bar app "Civ VI Turn Announcer" in your Applications folder:
+        civ6-turn-announcer --install-app
     EOS
   end
 
