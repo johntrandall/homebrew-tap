@@ -1,8 +1,8 @@
 class Civ6TurnAnnouncer < Formula
   desc "Spoken turn alerts for live multiplayer Civilization VI"
   homepage "https://github.com/johntrandall/civ6-turn-announcer"
-  url "https://github.com/johntrandall/civ6-turn-announcer/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "cc40488bc56aaa8fb8268ede8848332c492d8b215d6280306be6ae0749c72cf1"
+  url "https://github.com/johntrandall/civ6-turn-announcer/archive/refs/tags/v0.4.3.tar.gz"
+  sha256 "0b117637a48f5e6b8fb546f8d9be20efd89dc882832d507a9f4459edc4b4b35c"
   license "MIT"
   head "https://github.com/johntrandall/civ6-turn-announcer.git", branch: "main"
 
